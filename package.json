@@ -16,7 +16,7 @@
 	},
 	"dependencies": {
 		"@companion-module/base": "~1.11.3",
-		"ws": "^8.21.0"
+		"ws": "^8.23.0"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^2.8.0",
